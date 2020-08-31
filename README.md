@@ -10,6 +10,7 @@ The following types of documents are defined as part of the Core Schema library:
 
 * **Representations**: Mappings of the Core Schema to a specific form, such as
   JSON, XML, or YAML.
+  * [TAP Core Schema JSON Representation](json-representation.adoc) (CS-JSON)
 
 * **Profiles**: Selections of Core Schema attributes for a particular purpose.
 
