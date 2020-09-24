@@ -1,5 +1,5 @@
-TAP Core Schema
-===============
+TAP Core Person Schema
+======================
 :Date:     July 2020
 :Revision: v1.0.0
 
