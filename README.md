@@ -1,5 +1,7 @@
 # core-schema
 
+## TAP Core Person Schema
+
 The [TAP Core Person Schema](core-person-schema.adoc) defines a dictionary of common
 attributes used across various components of the TAP portfolio. The
 authoritative Core Schema is abstract -- it cannot be used directly, but is
