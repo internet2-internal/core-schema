@@ -1,6 +1,6 @@
-# core-schema
+# TAP Attribute Terminology
 
-## TAP Core Person Schema
+## TAP Attribute Dictionary
 
 The [TAP Attribute Dictiohnary](tap-core-person-schema.adoc) defines a dictionary of common
 attributes used across various components of the TAP portfolio. The
