@@ -13,7 +13,7 @@ The following types of documents are defined as part of the TAP Attribute Dictio
 
 * **Formatting**: Mappings of the Core Schema to a specific form, such as
   JSON, XML, or YAML.
-  * [TAP Core Person Schema: How to Create a JSON Representation](tap-core-person-schema-create-json-representation.adoc) (CS-JSON)
+  * [TAP Attribute Dictionary: How to Create a JSON Representation](tap-core-person-schema-create-json-representation.adoc) (CS-JSON)
 
 * **Protocols**: A specification for implementation, based on a Representation
   and perhaps a Profile. Of all the Core Schema documents, only Protocols are
