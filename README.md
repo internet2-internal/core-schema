@@ -18,5 +18,5 @@ When discussing schema, TAP defines two terms, formatting and protocol, in quite
 
 Example 1: "eduPerson LDIF" would refer to the eduPerson attributes expressed in the **format** defined in _RFC2849 The LDAP Data Interchange Format (LDIF) - Technical Specification_
 
-Example 2: eduPerson attributes on an LDAP server can be queried by an LDAP client using the LDAP **Protocol** defined in _RFC4519 Lightweight Directory Access Protocol (LDAP) Schema for User Applications_
+Example 2: eduPerson attributes on an LDAP server can be queried by an LDAP client using the LDAP **protocol** defined in _RFC4519 Lightweight Directory Access Protocol (LDAP) Schema for User Applications_
 
