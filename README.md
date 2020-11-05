@@ -2,7 +2,7 @@
 
 ## TAP Attribute Dictionary
 
-The [TAP Attribute Dictiohnary](tap-core-person-schema.adoc) defines a dictionary of common
+The [TAP Attribute Dictionary](tap-core-person-schema.adoc) defines a dictionary of common
 attributes used across various components of the TAP portfolio. The
 normative specification of the TAP Attribute Dictionary is abstract -- it cannot be used directly, but is
 best thought of as an *attribute library* that can be used to construct othe documents.
