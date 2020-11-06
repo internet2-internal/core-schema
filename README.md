@@ -2,7 +2,7 @@
 
 ## TAP Attribute Dictionary
 
-The [TAP Attribute Dictionary](tap-attribbute-dictionary.adoc) defines a large collection of 
+The [TAP Attribute Dictionary](tap-attribute-dictionary.adoc) defines a large collection of 
 attributes used across one or more components of the TAP portfolio and across higher education more generally. It is best thought of as an *attribute library* that can be drawn from to construct other documents, specifications, and software artifacts. As additional attributes of utility emerge from ongoing work, they may become new entries in the Attribute Dictionary.
 
 The normative specification of the TAP Attribute Dictionary is an abstract data model -- To be of use in code, it must be mapped to specific formats and protocols. 
