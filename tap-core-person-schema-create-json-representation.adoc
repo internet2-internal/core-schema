@@ -1,6 +1,6 @@
 ## TAP Schema: How to Create a JSON Representation
 :Date:     November 2020
-:Revision: v1.1.0
+:Revision: v 1.1.0
 
 {revision} {date}
 
