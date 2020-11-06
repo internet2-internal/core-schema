@@ -1,4 +1,4 @@
-## TAP Schema: How to Create a JSON Representation
+## TAP Attribute Dictionary: How to Create a JSON Representation
 :Date:     November 2020
 :Revision: v 1.1.0
 
