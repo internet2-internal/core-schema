@@ -8,7 +8,7 @@
 Copyright (C) 2020
 University Corporation for Advanced Internet Development, Inc.
 
-## About the Core Schema
+## About the TAP Attribute Dictionary
 
 The TAP Core Schema defines a dictionary of common attributes used across
 various components of the TAP portfolio. The authoritative Core Schema is
