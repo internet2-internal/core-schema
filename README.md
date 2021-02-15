@@ -14,9 +14,12 @@ TAP uses the word "schema" as a rather broad and loose term for data models gene
   * [TAP Attribute Dictionary: How to Create a JSON Representation](tap-core-person-schema-create-json-representation.adoc) (CS-JSON)
   * Example: "eduPerson LDIF" would refer to eduPerson attributes expressed in the LDIF **Representation** defined in _RFC2849 The LDAP Data Interchange Format (LDIF) - Technical Specification_
 
+* **Profile**: An annotated subset of the Attribute Dictionary specifying syntactic and semantic restrictions, if any, 
+    when using the attribute in a specified schema.
+  * Example: "The eduPerson Profile [of the Attribute Dictionary]"
 
 * **Protocol**: A formal specification defining the specific conventions by which two entities interoperate to accomplish a set of actions. Protocols are
-  designed to be implementable in software.
+    designed to be implementable in software.
   * Example: eduPerson attributes on an LDAP server can be queried by an LDAP client using the LDAP **protocol** defined in _RFC4519 Lightweight Directory Access Protocol (LDAP) Schema for User Applications_
 
 
